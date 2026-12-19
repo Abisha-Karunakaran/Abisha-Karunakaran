@@ -8,10 +8,10 @@
 
 ## 🌟 About Me
 
-I'm a passionate technology enthusiast with an interest in software engineering, application development, artificial intelligence, and emerging technologies.
+I'm a technology enthusiast passionate about software development, problem-solving, and exploring emerging technologies.
 
 - 🎓 Pursuing BSc (Hons) Computer Science in Artificial Intelligence & Data Science.
-- 🎓 Completed HND in Software Engineering.
+- 🎓 Successfully completed HND in Software Engineering.
 - 💻 Currently working as a **Developer Intern**.
 - 🧪 Previously worked as a **QA Intern for 6 months**.
 - 🌐 Interested in Full-Stack Development and Software Engineering.
@@ -27,9 +27,9 @@ I'm a passionate technology enthusiast with an interest in software engineering,
 ### 💻 Developer Intern | Current
 
 - Gaining practical experience in software development.
-- Working on development tasks and improving programming skills.
-- Exploring real-world software engineering practices.
-- Continuously improving problem-solving and technical skills.
+- Improving programming and problem-solving skills.
+- Learning real-world software engineering practices.
+- Exploring application development and development workflows.
 
 ### 🧪 QA Intern | 6 Months
 
@@ -37,43 +37,41 @@ I'm a passionate technology enthusiast with an interest in software engineering,
 - Worked with manual and automation testing activities.
 - Explored black-box and white-box testing concepts.
 - Practiced test case execution and bug reporting.
-- Gained exposure to web and mobile application testing.
+- Gained experience in web and mobile application testing.
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### Frontend Development
+### 🌐 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### AI & Data Science
+### 📊 AI & Data Science
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-### Testing & Quality Assurance
+### 🧪 Testing & Quality Assurance
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Maestro](https://img.shields.io/badge/Maestro-6C47FF?style=for-the-badge&logoColor=white)
+![Maestro](https://img.shields.io/badge/Maestro-6C47FF?style=for-the-badge)
 
-### UI/UX Design
+### 🎨 UI/UX Design
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### Tools & Platforms
+### 🔧 Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -83,58 +81,32 @@ I'm a passionate technology enthusiast with an interest in software engineering,
 
 ## 🚀 Featured Projects
 
-### 🔬 Explainable Deep Learning for Solar Cell Micro-Crack Detection
+Explore my repositories to discover my development work, programming practice, and technical experiments.
 
-**AI & Data Science Research Project – In Progress**
+[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Abisha-Karunakaran?tab=repositories)
 
-Research focused on detecting and segmenting tiny micro-cracks in solar cell Electroluminescence (EL) images using lightweight deep learning and attention mechanisms.
-
-**Research Focus:**
-- Micro-crack detection in solar cell EL images.
-- Pixel-level crack segmentation.
-- Attention-guided deep learning.
-- Explainable AI (XAI) visualizations.
-- Model performance evaluation.
-
-**Technologies:** Python · Deep Learning · Computer Vision · Explainable AI
+*More projects and practical implementations will be added as I continue my development journey.*
 
 ---
 
-### 💻 Web Development Projects
+## 🔬 Research Interests
 
-Interested in developing responsive and user-friendly web applications using modern web technologies.
+I'm interested in exploring AI-powered solutions to real-world problems.
 
-**Focus Areas:**
-- Frontend development.
-- Backend application development.
-- Database integration.
-- Responsive UI design.
-- Full-Stack application development.
+- 🤖 Explainable Artificial Intelligence (XAI).
+- 🧠 Deep Learning and Neural Networks.
+- 👁️ Computer Vision and Image Processing.
+- 🔍 Image Segmentation and Object Detection.
+- ☀️ AI applications in Solar Cell Defect Detection.
+- 📊 Machine Learning and Data Science.
 
-**Technologies:** HTML · CSS · JavaScript · Bootstrap · PHP
+**Research Idea:** Explainable Lightweight Attention-Guided Deep Learning for Micro-Crack Detection and Segmentation in Solar Cell Electroluminescence Images.
 
-[Explore My Repositories →](https://github.com/Abisha-Karunakaran?tab=repositories)
-
----
-
-### 🧪 Software Testing & Automation
-
-Practical experience in web and mobile application quality assurance.
-
-**Focus Areas:**
-- Test case design and execution.
-- Web application automation.
-- Mobile application testing.
-- Bug identification and reporting.
-- Software quality validation.
-
-**Technologies:** Playwright · Maestro · JavaScript
+*Research idea – not yet started.*
 
 ---
 
-## 📚 Learning Journey
-
-I'm continuously expanding my knowledge in different areas of technology.
+## 📚 Currently Learning
 
 | Area | Learning Focus |
 |---|---|
@@ -143,16 +115,14 @@ I'm continuously expanding my knowledge in different areas of technology.
 | Artificial Intelligence | Machine Learning & Deep Learning |
 | Data Science | Data Analysis & Visualization |
 | Quality Assurance | Test Automation |
-| UI/UX | User-Centered Design |
+| UI/UX Design | User-Centered Design |
 
 ---
 
-## ✍️ Technical Interests
+## 🎯 Areas of Interest
 
-I enjoy exploring and learning about:
-
-- 💻 Software Engineering & Development.
-- 🌐 Full-Stack Web Applications.
+- 💻 Software Engineering & Application Development.
+- 🌐 Full-Stack Web Development.
 - 🤖 Artificial Intelligence & Machine Learning.
 - 📊 Data Science & Data Analytics.
 - 🧪 Software Testing & Automation.
@@ -187,7 +157,7 @@ I enjoy exploring and learning about:
 
 ---
 
-### 💡 My Developer Philosophy
+## 💡 My Developer Philosophy
 
 **"Dream. Learn. Code. Build. Innovate."**
 
