@@ -1,10 +1,8 @@
 # 👋 Hey there! I'm Abisha
 
-\<h3 align="center">💻 Developer Intern | 🎓 Computer Science Undergraduate | 🤖 AI & Data Science Enthusiast\</h3>
+### 💻 Developer Intern | 🎓 Computer Science Undergraduate | 🤖 AI & Data Science Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%26+Tech+Enthusiast;Exploring+AI+%26+Data+Science;Building+Real-World+Applications;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%26+Tech+Enthusiast;Exploring+AI+%26+Data+Science;Building+Real-World+Applications;Always+Learning+Something+New)!" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%26+Tech+Enthusiast;Exploring+AI+%26+Data+Science;Building+Real-World+Applications;Always+Learning+Something+New!)
 
 ---
 
@@ -28,38 +26,38 @@ I'm a passionate technology enthusiast interested in building innovative solutio
 
 ### 💻 Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js,php](https://skillicons.dev/icons?i=python,java,js,php)" /> \</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### 🌐 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" /> \</p>
-
-### ⚙️ Backend & Database
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" /> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### 🧪 Testing & Design
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=playwright,figma](https://skillicons.dev/icons?i=playwright,figma)" /> \</p>
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ### 🔧 Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
 ### 💻 Developer Intern
-
-- Working on software development activities.
-- Improving practical programming and problem-solving skills.
-- Learning to build and maintain real-world applications.
+- Currently gaining practical software development experience.
+- Working on improving programming and problem-solving skills.
+- Exploring real-world application development and software engineering practices.
 
 ### 🧪 QA Intern | 6 Months
-
 - Gained practical experience in Software Quality Assurance.
 - Worked with software testing processes.
 - Explored manual testing and test automation.
@@ -73,55 +71,43 @@ I'm a passionate technology enthusiast interested in building innovative solutio
 - 📊 Data Science & Data Analytics
 - 🧠 Deep Learning
 - 🌐 MERN Stack Development
-- 🧪 Software Testing & Automation
+- 🧪 Advanced Software Testing & Automation
 - 📈 Data Visualization
 
 ---
 
 ## 🚀 Featured Projects
 
-\<p align="center">   \<a href="[https://github.com/YOUR_GITHUB_USERNAME?tab=repositories](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-My_Repositories-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+Explore my GitHub repositories to discover my projects, experiments, and development journey.
 
-Check out my repositories to explore my projects, experiments, and learning journey.
+[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Abisha-Karunakaran?tab=repositories)
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abisha-Karunakaran&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abisha-Karunakaran&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Abisha-Karunakaran&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-\</p>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Abisha-Karunakaran&theme=tokyonight&no-frame=true&row=1&column=6)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="YOUR_PORTFOLIO_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=firefox](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge\&logo=firefox)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
 
 ---
 
-\<p align="center">
-&#x20; 💙 \<b>"Code. Learn. Build. Innovate. Repeat."\</b> 💙
-\</p>
+### 💙 Code. Learn. Build. Innovate. Repeat.
 
-\<p align="center">
-&#x20; Thanks for visiting my profile! Let's connect and build something amazing together. 🚀
-\</p>
+Thanks for visiting my profile! Let's connect and build something amazing together. 🚀
